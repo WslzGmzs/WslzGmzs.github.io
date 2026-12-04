@@ -217,6 +217,13 @@ appendWindowsPath = false
 <li>如果报错了 <code class="notranslate">Connection refused</code>，记得看局域网代理有没有打开，一般默认是只监听<code class="notranslate">127.0.0.1</code></li>
 </ol>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/a792a96b-c605-4a24-aad8-4f32525f60a3"><img width="851" height="751" alt="Image" src="https://github.com/user-attachments/assets/a792a96b-c605-4a24-aad8-4f32525f60a3" style="max-width: 100%; height: auto; max-height: 751px;; aspect-ratio: 851 / 751; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>
+<ol start="5">
+<li>为 Node 开启使用环境代理</li>
+</ol>
+<pre class="notranslate"><code class="notranslate">cat &gt;&gt; ~/.bashrc &lt;&lt;'EOF'
+export NODE_USE_ENV_PROXY=1
+EOF
+</code></pre>
 </details>
 <hr>
 <p>实现<strong>硬件加速</strong>图形渲染</p>
